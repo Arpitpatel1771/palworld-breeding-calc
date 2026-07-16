@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Palworld Breeding Planner</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">◆</span>
+      <h1>Palworld Breeding Planner</h1>
+    </div>
+    <nav class="tabs">
+      <button class="tab active" data-tab="picker">Roster</button>
+      <button class="tab" data-tab="reachable">Reachable</button>
+      <button class="tab" data-tab="target">Target</button>
+    </nav>
+    <div class="roster-stat" id="roster-stat"></div>
+  </header>
+
+  <main>
+    <!-- PICKER -->
+    <section id="tab-picker" class="tabpanel active">
+      <div class="toolbar">
+        <input id="picker-search" class="search" type="search" placeholder="Search Pals by name…" />
+        <div class="work-filter">
+          <label>Work ≥</label>
+          <select id="picker-work"></select>
+          <input id="picker-work-min" type="number" min="0" max="10" value="0" />
+        </div>
+        <label class="chk"><input type="checkbox" id="picker-owned-only" /> Owned only</label>
+        <span class="spacer"></span>
+        <button id="picker-clear" class="btn ghost">Clear all</button>
+        <span id="picker-count" class="muted"></span>
+      </div>
+      <div id="picker-list" class="pal-grid"></div>
+    </section>
+
+    <!-- REACHABLE -->
+    <section id="tab-reachable" class="tabpanel">
+      <div class="toolbar">
+        <input id="reach-search" class="search" type="search" placeholder="Filter by name…" />
+        <div class="work-filter">
+          <label>Work</label>
+          <select id="reach-work"></select>
+          <select id="reach-op">
+            <option value=">=">&ge;</option>
+            <option value="<=">&le;</option>
+            <option value="==">=</option>
+            <option value=">">&gt;</option>
+            <option value="<">&lt;</option>
+          </select>
+          <input id="reach-val" type="number" min="0" max="10" value="0" />
+        </div>
+        <label class="chk"><input type="checkbox" id="reach-hide-owned" /> Hide owned</label>
+        <button id="reach-refresh" class="btn">Apply work</button>
+        <span id="reach-count" class="muted"></span>
+      </div>
+      <p class="muted hint">Click any column header to sort.</p>
+      <div class="table-wrap">
+        <table id="reach-table" class="data-table">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TARGET -->
+    <section id="tab-target" class="tabpanel">
+      <div class="toolbar">
+        <input id="target-search" class="search" type="search" placeholder="Pick a target Pal…" list="target-datalist" />
+        <datalist id="target-datalist"></datalist>
+        <button id="target-go" class="btn">Plan</button>
+      </div>
+      <div id="target-result"></div>
+    </section>
+  </main>
+
+  <!-- CASCADE DIALOG -->
+  <div id="cascade-backdrop" class="backdrop hidden">
+    <div class="modal">
+      <h2 id="cascade-title">Mark bred</h2>
+      <p class="muted">Tick the Pals to fold into your roster. Everything checked will be added as owned.</p>
+      <div id="cascade-list" class="cascade-list"></div>
+      <div class="modal-actions">
+        <label class="chk"><input type="checkbox" id="cascade-all" checked /> Select all</label>
+        <span class="spacer"></span>
+        <button id="cascade-cancel" class="btn ghost">Cancel</button>
+        <button id="cascade-confirm" class="btn primary">Confirm &amp; add</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

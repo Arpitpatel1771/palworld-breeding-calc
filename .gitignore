@@ -1,1 +1,8 @@
 .claude/
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime-generated (not source data): user roster + the derived breeding index.
+state/
+index/
