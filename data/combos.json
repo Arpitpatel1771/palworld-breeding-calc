@@ -1,0 +1,1006 @@
+{
+ "_source": "tylercamp/palcalc @ PalCalc.Model/{db,breeding}.json (MIT), db Version v26, retrieved 2026-07-17. Combos derived by diffing the resolved pair table against the CombiRank formula; replays 44851/44851 rows exactly.",
+ "combos": [
+  {
+   "parent_a": "BadCatgirl",
+   "parent_b": "AmaterasuWolf",
+   "child": "AmaterasuWolf_Dark",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "GhostBeast",
+   "parent_b": "Baphomet",
+   "child": "Baphomet_Dark",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "Bastet",
+   "parent_b": "Penguin",
+   "child": "Bastet_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "PurpleSpider",
+   "parent_b": "BerryGoat",
+   "child": "BerryGoat_Dark",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "IceFox",
+   "parent_b": "BirdDragon",
+   "child": "BirdDragon_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "BlackPuppy",
+   "parent_b": "IceCrocodile",
+   "child": "BlackPuppy_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "SnowPeafowl",
+   "parent_b": "BlueDragon",
+   "child": "BlueDragon_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "LavaGirl",
+   "parent_b": "BluePlatypus",
+   "child": "BluePlatypus_Fire",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "BlueberryFairy",
+   "parent_b": "CactusDoll",
+   "child": "CactusDoll_Dark",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "ThunderDog",
+   "parent_b": "CaptainPenguin",
+   "child": "CaptainPenguin_Black",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "CatMage",
+   "parent_b": "FoxMage",
+   "child": "CatMage_Fire",
+   "gender_a": "female",
+   "gender_b": "male"
+  },
+  {
+   "parent_a": "YakushimaBoss001",
+   "parent_b": "ChickenPal",
+   "child": "ChickenPal",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaBoss001_Small",
+   "parent_b": "ChickenPal",
+   "child": "ChickenPal",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001",
+   "parent_b": "ChickenPal",
+   "child": "ChickenPal",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Blue",
+   "parent_b": "ChickenPal",
+   "child": "ChickenPal",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Pink",
+   "parent_b": "ChickenPal",
+   "child": "ChickenPal",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Purple",
+   "parent_b": "ChickenPal",
+   "child": "ChickenPal",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Rainbow",
+   "parent_b": "ChickenPal",
+   "child": "ChickenPal",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Red",
+   "parent_b": "ChickenPal",
+   "child": "ChickenPal",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster002",
+   "parent_b": "ChickenPal",
+   "child": "ChickenPal",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003",
+   "parent_b": "ChickenPal",
+   "child": "ChickenPal",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003_Purple",
+   "parent_b": "ChickenPal",
+   "child": "ChickenPal",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "WhiteDeer",
+   "parent_b": "CubeTurtle",
+   "child": "CubeTurtle_Neutral",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "WingGolem",
+   "parent_b": "DarkScorpion",
+   "child": "DarkScorpion_Ground",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "WindChimes",
+   "parent_b": "Deer",
+   "child": "Deer_Ground",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "ElecSnail",
+   "parent_b": "TentacleTurtle_Ground",
+   "child": "ElecSnail_Ground",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "Serpent",
+   "parent_b": "FairyDragon",
+   "child": "FairyDragon_Water",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "BlueThunderHorse",
+   "parent_b": "FengyunDeeper",
+   "child": "FengyunDeeper_Electric",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "FireKirin",
+   "parent_b": "CatMage",
+   "child": "FireKirin_Dark",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "ThunderDog",
+   "parent_b": "FlowerDinosaur",
+   "child": "FlowerDinosaur_Electric",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "FlowerDoll",
+   "parent_b": "Ronin",
+   "child": "FlowerDoll_Fire",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "Kirin",
+   "parent_b": "FlyingManta",
+   "child": "FlyingManta_Thunder",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "CatMage",
+   "parent_b": "FoxMage",
+   "child": "FoxMage_Dark",
+   "gender_a": "male",
+   "gender_b": "female"
+  },
+  {
+   "parent_a": "CandleGhost",
+   "parent_b": "GhostAnglerfish",
+   "child": "GhostAnglerfish_Fire",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "GhostDragon",
+   "parent_b": "Suzaku",
+   "child": "GhostDragon_Fire",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "GhostRabbit",
+   "parent_b": "FlowerDoll",
+   "child": "GhostRabbit_Grass",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "SmallArmadillo",
+   "parent_b": "Gorilla",
+   "child": "Gorilla_Ground",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "GrassGolem",
+   "parent_b": "CandleGhost",
+   "child": "GrassGolem_Dark",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "Yeti",
+   "parent_b": "GrassMammoth",
+   "child": "GrassMammoth_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "GrassMinotaur",
+   "parent_b": "RockBeast_Ice",
+   "child": "GrassMinotaur_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "ElecPanda",
+   "parent_b": "GrassPanda",
+   "child": "GrassPanda_Electric",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "ThunderBird",
+   "parent_b": "HadesBird",
+   "child": "HadesBird_Electric",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "Penguin",
+   "parent_b": "Hedgehog",
+   "child": "Hedgehog_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "HerculesBeetle",
+   "parent_b": "DrillGame",
+   "child": "HerculesBeetle_Ground",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "Horus",
+   "parent_b": "Umihebi",
+   "child": "Horus_Water",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "IceHorse",
+   "parent_b": "HadesBird",
+   "child": "IceHorse_Dark",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "IceNarwhal",
+   "parent_b": "WeaselDragon_Fire",
+   "child": "IceNarwhal_Fire",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "IceSeal",
+   "parent_b": "Serpent_Ground",
+   "child": "IceSeal_Ground",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "KendoFrog",
+   "parent_b": "Ronin_Dark",
+   "child": "KendoFrog_Dark",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "IceDeer",
+   "parent_b": "KingAlpaca",
+   "child": "KingAlpaca_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "KingSunfish",
+   "parent_b": "ElecLizard",
+   "child": "KingSunfish_Thunder",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "SnowPeafowl",
+   "parent_b": "Kirin",
+   "child": "Kirin_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "IceFox",
+   "parent_b": "Kitsunebi",
+   "child": "Kitsunebi_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "LazyCatfish",
+   "parent_b": "Deer_Ground",
+   "child": "LazyCatfish_Gold",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "LazyDragon",
+   "parent_b": "ElecCat",
+   "child": "LazyDragon_Electric",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "LilyQueen",
+   "parent_b": "DarkScorpion",
+   "child": "LilyQueen_Dark",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "LizardMan",
+   "parent_b": "LavaGirl",
+   "child": "LizardMan_Fire",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "Manticore",
+   "parent_b": "CatVampire",
+   "child": "Manticore_Dark",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "LavaGirl",
+   "parent_b": "Monkey",
+   "child": "Monkey_Fire",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "PinkRabbit",
+   "parent_b": "NegativeOctopus",
+   "child": "NegativeOctopus_Neutral",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "WhiteDeer",
+   "parent_b": "NightBlueHorse",
+   "child": "NightBlueHorse_Neutral",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "NightLady",
+   "parent_b": "NightLady_Dark",
+   "child": "NightLady",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "LongCat",
+   "parent_b": "OctopusGirl",
+   "child": "OctopusGirl_Neutral",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "ElecCat",
+   "parent_b": "Penguin",
+   "child": "Penguin_Electric",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "LittleBriarRose",
+   "parent_b": "PinkRabbit",
+   "child": "PinkRabbit_Grass",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "MysteryMask",
+   "parent_b": "RaijinDaughter",
+   "child": "RaijinDaughter_Water",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "RobinHood",
+   "parent_b": "CuteMole",
+   "child": "RobinHood_Ground",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "Yeti",
+   "parent_b": "RockBeast",
+   "child": "RockBeast_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "CandleGhost",
+   "parent_b": "Ronin",
+   "child": "Ronin_Dark",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "SakuraSaurus",
+   "parent_b": "BluePlatypus",
+   "child": "SakuraSaurus_Water",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "ScorpionMan",
+   "parent_b": "HadesBird_Electric",
+   "child": "ScorpionMan_Electric",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "LazyCatfish",
+   "parent_b": "Serpent",
+   "child": "Serpent_Ground",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "SharkKid",
+   "parent_b": "FlameBambi",
+   "child": "SharkKid_Fire",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "LeafPrincess",
+   "parent_b": "SkyDragon",
+   "child": "SkyDragon_Grass",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "StuffedShark",
+   "parent_b": "SharkKid_Fire",
+   "child": "StuffedShark_Fire",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "Suzaku",
+   "parent_b": "Umihebi",
+   "child": "Suzaku_Water",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "SmallArmadillo",
+   "parent_b": "SweetsSheep",
+   "child": "SweetsSheep_Ground",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "SwordCutlassfish",
+   "parent_b": "SharkKid_Fire",
+   "child": "SwordCutlassfish_Fire",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "DrillGame",
+   "parent_b": "TentacleTurtle",
+   "child": "TentacleTurtle_Ground",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "SnowPeafowl",
+   "parent_b": "ThunderBird",
+   "child": "ThunderBird_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "ThunderDog",
+   "parent_b": "IceFox",
+   "child": "ThunderDog_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "Umihebi",
+   "parent_b": "Manticore",
+   "child": "Umihebi_Fire",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "VolcanicMonster",
+   "parent_b": "IceFox",
+   "child": "VolcanicMonster_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "VolcanoDragon",
+   "parent_b": "VolcanicMonster_Ice",
+   "child": "VolcanoDragon_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "WeaselDragon",
+   "parent_b": "FlameBuffalo",
+   "child": "WeaselDragon_Fire",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "Werewolf",
+   "parent_b": "MopKing",
+   "child": "Werewolf_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "GoldenHorse",
+   "parent_b": "Deer_Ground",
+   "child": "WhiteDeer",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "WhiteDeer",
+   "parent_b": "AmaterasuWolf_Dark",
+   "child": "WhiteDeer_Dark",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "SleeveRabbit",
+   "parent_b": "WhiteMoth",
+   "child": "WhiteMoth_Neutral",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "WhiteTiger",
+   "parent_b": "FeatherOstrich",
+   "child": "WhiteTiger_Ground",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "WindChimes",
+   "parent_b": "MopBaby",
+   "child": "WindChimes_Ice",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "WingGolem",
+   "parent_b": "RedArmorBird",
+   "child": "WingGolem_Fire",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaBoss001_Small",
+   "parent_b": "YakushimaBoss001",
+   "child": "YakushimaBoss001",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001",
+   "parent_b": "YakushimaBoss001",
+   "child": "YakushimaBoss001",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Blue",
+   "parent_b": "YakushimaBoss001",
+   "child": "YakushimaBoss001",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Pink",
+   "parent_b": "YakushimaBoss001",
+   "child": "YakushimaBoss001",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Purple",
+   "parent_b": "YakushimaBoss001",
+   "child": "YakushimaBoss001",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Rainbow",
+   "parent_b": "YakushimaBoss001",
+   "child": "YakushimaBoss001",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Red",
+   "parent_b": "YakushimaBoss001",
+   "child": "YakushimaBoss001",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster002",
+   "parent_b": "YakushimaBoss001",
+   "child": "YakushimaBoss001",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003",
+   "parent_b": "YakushimaBoss001",
+   "child": "YakushimaBoss001",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003_Purple",
+   "parent_b": "YakushimaBoss001",
+   "child": "YakushimaBoss001",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001",
+   "parent_b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Blue",
+   "parent_b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Pink",
+   "parent_b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Purple",
+   "parent_b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Rainbow",
+   "parent_b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Red",
+   "parent_b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster002",
+   "parent_b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003",
+   "parent_b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003_Purple",
+   "parent_b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Blue",
+   "parent_b": "YakushimaMonster001",
+   "child": "YakushimaMonster001_Blue",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Pink",
+   "parent_b": "YakushimaMonster001",
+   "child": "YakushimaMonster001_Pink",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Pink",
+   "parent_b": "YakushimaMonster001_Blue",
+   "child": "YakushimaMonster001_Pink",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Purple",
+   "parent_b": "YakushimaMonster001_Pink",
+   "child": "YakushimaMonster001_Pink",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Red",
+   "parent_b": "YakushimaMonster001_Pink",
+   "child": "YakushimaMonster001_Pink",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Rainbow",
+   "parent_b": "YakushimaMonster001",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Rainbow",
+   "parent_b": "YakushimaMonster001_Blue",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Rainbow",
+   "parent_b": "YakushimaMonster001_Pink",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Rainbow",
+   "parent_b": "YakushimaMonster001_Purple",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Red",
+   "parent_b": "YakushimaMonster001_Rainbow",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster002",
+   "parent_b": "YakushimaMonster001_Rainbow",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003",
+   "parent_b": "YakushimaMonster001",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003",
+   "parent_b": "YakushimaMonster001_Blue",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003",
+   "parent_b": "YakushimaMonster001_Pink",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003",
+   "parent_b": "YakushimaMonster001_Rainbow",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003",
+   "parent_b": "YakushimaMonster001_Red",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003_Purple",
+   "parent_b": "YakushimaMonster001",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003_Purple",
+   "parent_b": "YakushimaMonster001_Blue",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003_Purple",
+   "parent_b": "YakushimaMonster001_Pink",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003_Purple",
+   "parent_b": "YakushimaMonster001_Rainbow",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003_Purple",
+   "parent_b": "YakushimaMonster001_Red",
+   "child": "YakushimaMonster001_Rainbow",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster001_Red",
+   "parent_b": "YakushimaMonster001",
+   "child": "YakushimaMonster001_Red",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster002",
+   "parent_b": "YakushimaMonster001",
+   "child": "YakushimaMonster002",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster002",
+   "parent_b": "YakushimaMonster001_Blue",
+   "child": "YakushimaMonster002",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster002",
+   "parent_b": "YakushimaMonster001_Pink",
+   "child": "YakushimaMonster002",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster002",
+   "parent_b": "YakushimaMonster001_Purple",
+   "child": "YakushimaMonster002",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster002",
+   "parent_b": "YakushimaMonster001_Red",
+   "child": "YakushimaMonster002",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003",
+   "parent_b": "YakushimaMonster002",
+   "child": "YakushimaMonster002",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003_Purple",
+   "parent_b": "YakushimaMonster002",
+   "child": "YakushimaMonster002",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003",
+   "parent_b": "YakushimaMonster001_Purple",
+   "child": "YakushimaMonster003_Purple",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003_Purple",
+   "parent_b": "YakushimaMonster001_Purple",
+   "child": "YakushimaMonster003_Purple",
+   "gender_a": null,
+   "gender_b": null
+  },
+  {
+   "parent_a": "YakushimaMonster003_Purple",
+   "parent_b": "YakushimaMonster003",
+   "child": "YakushimaMonster003_Purple",
+   "gender_a": null,
+   "gender_b": null
+  }
+ ]
+}
